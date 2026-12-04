@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.png" alt="image-studio: one Claude skill, five design engines" width="100%">
+</p>
+
 # Image Studio
 
 One Claude skill for designing images, posters, covers and banners. It routes each request to the best of five bundled engines, so you get Adobe-style results from a single plain-language request.
